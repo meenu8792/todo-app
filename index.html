@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card" id="card">
+    <h2 class="title">My To-Do List</h2>
+
+    <!-- Add Task -->
+    <div class="controls">
+        <input id="taskInput" placeholder="Add a task">
+        <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <!-- Action Bar -->
+    <div class="filters">
+        <button onclick="setFilter('all')">All</button>
+        <button onclick="setFilter('active')">Active</button>
+        <button onclick="setFilter('completed')">Completed</button>
+        <button onclick="clearAll()">Clear All</button>
+        <button onclick="toggleTheme()">🌙</button>
+    </div>
+
+    <p id="count"></p>
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
